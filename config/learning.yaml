@@ -1,0 +1,19 @@
+selectors:
+  promote_threshold: 0.70
+  demote_threshold: 0.30
+  score_updates:
+    success: 1.0
+    partial: 0.3
+    fail: -0.7
+retry_ladder:
+  - dom_primary
+  - dom_alternates
+  - reader_mode
+  - html_snapshot
+  - pdf_fetch
+  - handoff_review
+stopping_rules:
+  no_numeric_yield: 10
+  low_score_streak: 5
+
+

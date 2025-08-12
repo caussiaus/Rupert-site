@@ -1,0 +1,7 @@
+{
+  "money": "\\$\\s*[0-9][0-9\\.,]*(?:\\s*(million|billion))?",
+  "casualties": "([0-9][0-9,]*)\\s+(fatalit(?:y|ies)|death|injur(?:y|ies))",
+  "date_fallback": "(January|February|March|April|May|June|July|August|September|October|November|December)\\s+[0-9]{1,2},\\s+[0-9]{4}"
+}
+
+

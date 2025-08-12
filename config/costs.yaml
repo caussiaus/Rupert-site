@@ -1,0 +1,11 @@
+bandwidth_goal_kb_per_page: 250
+max_cost_per_hour_cad: 3.00
+rotate_on: [403, 429]
+sticky_ttl_sec: 900
+byte_savers:
+  - block_images
+  - block_fonts
+  - prefer_html_over_pdf
+  - dedupe_urls_by_hash
+
+

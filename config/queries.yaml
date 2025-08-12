@@ -1,0 +1,11 @@
+ibc:
+  - 'site:ibc.ca "{province}" {year} (insured OR losses OR damage)'
+  - 'site:ibc.ca {hazard} {year} {province}'
+canada:
+  - 'site:canada.ca (Disaster Financial Assistance OR DFAA) {province} {year}'
+provincial:
+  - 'site:gov.{prov_tld}.ca {hazard} {city} {year} (assistance OR damages OR evacuations)'
+media:
+  - 'site:cbc.ca {city} {hazard} {year} (injuries OR fatalities OR damage)'
+
+

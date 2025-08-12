@@ -1,0 +1,10 @@
+seeds:
+  - name: "PublicSafety_DFAA_2025_Announcements"
+    domain: "publicsafety.gc.ca"
+    urls:
+      - "https://www.publicsafety.gc.ca/cnt/mrgnc-mngmnt/rcvr-dsstrs/dsstr-fnncl-ssstnc/index-en.aspx"
+  - name: "IBC_Press_Releases"
+    domain: "ibc.ca"
+    urls:
+      - "https://ibc.ca/about-us/media-centre/media-releases"
+

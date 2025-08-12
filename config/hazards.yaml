@@ -1,0 +1,25 @@
+top:
+  - wildfire
+  - flood
+  - storm
+  - drought
+  - earthquake
+  - landslide
+  - heatwave
+  - hurricane
+  - cold
+
+subtypes:
+  storm: [hail, wind, tornado, atmospheric_river, ice_storm]
+  flood: [riverine, flash, coastal, rain_on_snow]
+  wildfire: [interface, landscape]
+
+matching:
+  window_days: 7
+  province_weight: 0.4
+  hazard_weight: 0.3
+  date_weight: 0.2
+  name_weight: 0.1
+threshold_link: 0.65
+
+

@@ -1,0 +1,18 @@
+rules:
+  - name: date_order
+    expr: start_date <= end_date
+  - name: insured_vs_total
+    expr: (insured is null) OR (total is null) OR (insured <= total)
+  - name: geo_overlap
+    expr: geom_intersects_provinces == true
+  - name: dfaa_sum
+    expr: abs(sum_dfaa_lines - stated_dfaa_total) <= 0.05 * stated_dfaa_total
+coverage_targets:
+  events_with_any_losses_pct: 0.60
+  events_with_insured_losses_pct: 0.40
+  events_with_dfaa_pct: 0.50
+block_publish_if:
+  - metric_drop_pct('events_total') > 0.20
+  - metric_drop_pct('events_with_geo') > 0.25
+
+
